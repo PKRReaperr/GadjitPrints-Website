@@ -31,7 +31,7 @@ export default [
     "listingId": "4634730917",
     "slug": "gadjit-rear-lens-cap",
     "title": "GADJIT Rear Lens Cap",
-    "summary": "Cover the mount end of your Canon EF lens between shoots with this black, 3D-printed GADJIT rear lens cap. Keep it as a spare or use it to replace a missing cap. Includes one rear lens cap only. The cap has a textured face with the GADJIT mark and a smooth, faceted outer edge.",
+    "summary": "Cover the mount end of your Canon EF lens between shoots with this black, 3D-printed GADJIT rear lens cap. Keep it as a spare or use it to replace a missing cap.",
     "imageUrls": [
       "https://i.etsystatic.com/64616969/r/il/cb81d6/9047657767/il_794xN.9047657767_haqt.jpg",
       "https://i.etsystatic.com/64616969/r/il/4f59c6/9047657769/il_794xN.9047657769_5qdt.jpg",
