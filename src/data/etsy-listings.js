@@ -12,15 +12,14 @@ export default [
     "summary": "Cover the rear mount of your Nikon F-mount lens between shoots with a black, 3D-printed GADJIT rear lens cap. Keep it as a spare or use it to replace a missing cap.",
     "imageUrls": [
       "https://i.etsystatic.com/64616969/r/il/cc65c4/9006446036/il_794xN.9006446036_fvd9.jpg",
-      "https://i.etsystatic.com/64616969/r/il/2c068b/9054266829/il_794xN.9054266829_mx0x.jpg",
+      "https://i.etsystatic.com/64616969/r/il/2a29b6/9006594888/il_794xN.9006594888_ma8n.jpg",
+      "https://i.etsystatic.com/64616969/r/il/b06c91/9054416409/il_794xN.9054416409_f97d.jpg",
+      "https://i.etsystatic.com/64616969/r/il/979de6/9006594872/il_794xN.9006594872_jplo.jpg",
       "https://i.etsystatic.com/64616969/r/il/2d1926/9054266875/il_794xN.9054266875_bxhp.jpg",
+      "https://i.etsystatic.com/64616969/r/il/2c068b/9054266829/il_794xN.9054266829_mx0x.jpg",
       "https://i.etsystatic.com/64616969/r/il/d4e810/9006446038/il_794xN.9006446038_qtfc.jpg",
       "https://i.etsystatic.com/64616969/r/il/5058ea/9006446032/il_794xN.9006446032_brug.jpg",
-      "https://i.etsystatic.com/64616969/r/il/d53b1a/9054266879/il_794xN.9054266879_g9vo.jpg",
-      "https://i.etsystatic.com/64616969/r/il/fa1739/9054266803/il_794xN.9054266803_grd5.jpg",
-      "https://i.etsystatic.com/64616969/r/il/2a29b6/9006594888/il_794xN.9006594888_ma8n.jpg",
-      "https://i.etsystatic.com/64616969/r/il/979de6/9006594872/il_794xN.9006594872_jplo.jpg",
-      "https://i.etsystatic.com/64616969/r/il/b06c91/9054416409/il_794xN.9054416409_f97d.jpg"
+      "https://i.etsystatic.com/64616969/r/il/d53b1a/9054266879/il_794xN.9054266879_g9vo.jpg"
     ],
     "personalization": "none",
     "hasOptions": true
